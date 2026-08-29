@@ -1,0 +1,6 @@
+{
+  "name": "Aura Commerce Platform",
+  "description": "Full-stack modern e-commerce platform with soft-delete impact auditing, customer experience features, multi-variants, admin operations, and order lifecycle management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
