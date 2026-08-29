@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aura Commerce Platform</title>
+    <meta name="description" content="Full-stack modern e-commerce platform with soft-delete impact auditing, customer experience features, multi-variants, admin operations, and order lifecycle management." />
+    <meta property="og:title" content="Aura Commerce Platform" />
+    <meta property="og:description" content="Full-stack modern e-commerce platform with soft-delete impact auditing, customer experience features, multi-variants, admin operations, and order lifecycle management." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
